@@ -1,0 +1,4 @@
+Questo è un file di esempio.
+Contiene alcune righe di testo.
+Ecco la terza riga.
+Quarta riga.
